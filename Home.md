@@ -31,6 +31,6 @@ In diesem Wiki ist mein Beispielcode aus der Gist-Übung sowie ein Bild mit eine
 
 ## Das Bild
 
-<img width="512" height="512" alt="grafik" src="https://github.com/user-attachments/assets/b288237f-ccee-46b8-ba6a-0964b0b529c9" />)
+<img width="512" height="512" alt="grafik" src="https://github.com/user-attachments/assets/b288237f-ccee-46b8-ba6a-0964b0b529c9" />
 
 Bildbeschreibung: Dieses Bild stammt aus meiner Gist-Übung.
